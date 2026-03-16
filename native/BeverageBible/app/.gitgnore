@@ -1,0 +1,42 @@
+# Android/IntelliJ IDEA related
+.gradle/
+.idea/
+local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+/local.properties
+/.vscode/
+*.iml
+
+# Android Studio
+*.apk
+*.ap_
+/output.json
+/crashlytics-build.properties
+
+# Keystore files
+*.jks
+*.keystore
+
+# Gradle files
+.gradle/
+/build/
+/app/build/
+/app/release/
+
+# Generated files
+/build
+/.gradle
+/local.properties
+/captures/
+/.externalNativeBuild/
+
+# Log files
+*.log
+
+# Mac OS files
+.DS_Store

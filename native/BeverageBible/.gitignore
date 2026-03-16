@@ -1,0 +1,9 @@
+# Ignore Gradle and build directories
+.gradle/
+.idea/
+build/
+app/build/
+app/.cxx/
+*.iml
+local.properties
+.DS_Store
